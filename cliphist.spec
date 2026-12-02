@@ -1,10 +1,10 @@
 Name:		cliphist
 Version:	0.6.1
-Release:	1
+Release:	2
 Source0:	https://github.com/sentriz/cliphist/archive/v%{version}/%{name}-v%{version}.tar.gz
 Source1:	vendor_cliphist-v0.6.1.tar.xz
 Summary:	clipboard history “manager” for wayland
-URL:		https://github.com/cliphist/cliphist
+URL:		https://github.com/sentriz/cliphist
 License:	GPL-3.0
 Group:	    Wayland
 BuildRequires:	go
